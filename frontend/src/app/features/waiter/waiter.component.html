@@ -1,0 +1,163 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div class="mesero-titles">
+      <h2>Gestiona atenciones para mesa o llevar</h2>
+      <p>
+        Abre atenciones, revisa pedidos existentes y envia nuevos pedidos a
+        cocina.
+      </p>
+    </div>
+    <button class="primary-btn" (click)="openTakeAway()">
+      <i data-lucide="handbag"></i> Para llevar
+    </button>
+  </div>
+
+  <div class="two-col wide-left">
+    <article class="clay data-card">
+      <h3>Mesas disponibles</h3>
+      <div class="card-grid">
+        @for (mesa of mesas; track mesa.idMesa) {
+          <button class="table-card table-icon-card" (click)="openTable(mesa)">
+            <span class="table-icon"><i data-lucide="coffee"></i></span>
+            <strong>Mesa {{ mesa.numero }}</strong>
+            <span class="detalles-mesa">
+              {{ mesa.capacidad }} personas /
+              {{ mesa.ubicacion || "Salon" }}
+            </span>
+          </button>
+        }
+      </div>
+    </article>
+
+    <article class="clay data-card">
+      <h3>Mis atenciones activas</h3>
+      @for (at of atenciones; track at.idAtencion) {
+        <div
+          class="attention-row"
+          [class.selected]="selected?.idAtencion === at.idAtencion"
+          (click)="select(at)"
+        >
+          <strong>{{ label(at) }}</strong>
+          <small>
+            {{ at.estado }} &middot;
+            {{ at.totalAcumulado | currency: "PEN" : "S/ " }}
+          </small>
+        </div>
+      }
+    </article>
+  </div>
+
+  <!-- Modal realizar pedido -->
+  @if (showAttentionModal && selected) {
+    <div class="modal-backdrop" (click)="closeAttentionModal()">
+      <article
+        class="modal-card attention-modal"
+        (click)="$event.stopPropagation()"
+      >
+        <div class="section-head">
+          <div>
+            <h3>{{ label(selected) }}</h3>
+            <small>
+              {{ selected.estado }} &middot; Total
+              {{ selected.totalAcumulado | currency: "PEN" : "S/ " }}
+            </small>
+          </div>
+          <button
+            class="close-modal"
+            type="button"
+            aria-label="Cerrar detalle de atencion"
+            (click)="closeAttentionModal()"
+          >
+            x
+          </button>
+        </div>
+
+        <h3>Pedidos realizados</h3>
+        @if (!pedidos.length) {
+          <p class="muted">Esta atencion todavia no tiene pedidos enviados.</p>
+        }
+        <div class="list-grid">
+          @for (pedido of pedidos; track pedido.idPedido) {
+            <div class="mini-card">
+              <strong>Pedido #{{ pedido.idPedido }}</strong>
+              <small>
+                {{ pedido.estado }} &middot;
+                {{ pedido.fechaCreacion | date: "short" }}
+              </small>
+              @for (det of pedido.detalles; track det.idProducto) {
+                <div class="row-line">
+                  <span>{{ det.cantidad }} x {{ det.nombreProducto }}</span>
+                  <strong>{{ det.subtotal | currency: "PEN" : "S/ " }}</strong>
+                </div>
+                @if (det.observacion) {
+                  <small>Nota: {{ det.observacion }}</small>
+                }
+              }
+              <strong>Total {{ pedido.total | currency: "PEN" : "S/ " }}</strong>
+            </div>
+          }
+        </div>
+        <div class="modal-actions">
+          <button class="ghost-btn cancelar-atencion" (click)="cancelAttention()">
+            Cancelar atencion
+          </button>
+          <button class="ghost-btn btn-cobro" (click)="requestPayment()">
+            Solicitar cobro
+          </button>
+          <button class="primary-btn" (click)="startAnotherOrder()">
+            Realizar otro pedido
+          </button>
+        </div>
+      </article>
+    </div>
+  }
+
+  @if (selected && orderMode) {
+    <div class="two-col">
+      <article class="clay data-card">
+        <h3>Catalogo de Productos</h3>
+        <div class="product-grid">
+          @for (p of productos; track p.idProducto) {
+            <button
+              class="product-card"
+              [disabled]="!p.disponible"
+              (click)="addProduct(p)"
+            >
+              @if (p.imagenUrl) {
+                <img
+                  class="product-thumb"
+                  [src]="p.imagenUrl"
+                  [alt]="p.nombre"
+                />
+              }
+              <strong>{{ p.nombre }}</strong>
+              <b>{{ p.precio | currency: "PEN" : "S/ " }}</b>
+              <button>A&ntilde;adir</button>
+            </button>
+          }
+        </div>
+      </article>
+
+      <article class="clay data-card">
+        <h3>Carrito de pedidos</h3>
+        @for (item of cart; track item.idProducto) {
+          <div class="row-line cart-line">
+            <span>{{ productName(item.idProducto) }}</span>
+            <input type="number" min="1" [(ngModel)]="item.cantidad" />
+            <input placeholder="Nota" [(ngModel)]="item.observacion" />
+            <button (click)="remove(item.idProducto)">
+              <i data-lucide="trash-2"></i>Quitar
+            </button>
+          </div>
+        }
+        <button
+          class="primary-btn"
+          (click)="sendOrder()"
+          [disabled]="cart.length === 0"
+        >
+          <i data-lucide="send-horizontal"></i>Enviar a Cocina
+        </button>
+      </article>
+    </div>
+  }
+</section>

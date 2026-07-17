@@ -1,0 +1,396 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div>
+      <small>Cajero</small>
+      <h2>Cobros y comprobantes</h2>
+      <p>
+        Gestiona pagos pendientes y emite comprobantes desde modales claros.
+      </p>
+    </div>
+    @if (!turno) {
+      <button class="primary-btn" (click)="openTurn()">Abrir turno</button>
+    } @else {
+      <button class="ghost-btn" (click)="closeTurn()">Cerrar turno</button>
+    }
+  </div>
+
+  @if (turno) {
+    <article class="clay data-card">
+      <h3>Turno abierto</h3>
+      <div class="row-line">
+        <span>Apertura</span
+        ><strong>{{ turno.montoApertura | currency: "PEN" : "S/ " }}</strong>
+      </div>
+      <div class="row-line">
+        <span>Inicio</span
+        ><strong>{{ turno.fechaHoraApertura | date: "short" }}</strong>
+      </div>
+    </article>
+  }
+
+  <article class="clay data-card">
+    <h3>Atenciones para cobrar</h3>
+    <div class="list-grid">
+      @for (at of pending; track at.idAtencion) {
+        <div class="mini-card pay-card">
+          @if (at.tipoAtencion === "MESA") {
+            <span class="table-icon"><i data-lucide="layout-grid"></i></span>
+          }
+          <strong>{{ attentionLabel(at) }}</strong>
+          <small
+            >{{ at.estado }} · Total
+            {{ at.totalAcumulado | currency: "PEN" : "S/ " }}</small
+          >
+          <div>
+            <button
+              (click)="openPayment(at)"
+              [disabled]="!turno || at.estado === 'PAGADA'">
+              Registrar pago
+            </button>
+            <button
+              (click)="openVoucher(at)"
+              [disabled]="at.estado !== 'PAGADA'">
+              Comprobante
+            </button>
+          </div>
+        </div>
+      }
+    </div>
+  </article>
+
+  @if (paymentModal && selected) {
+  <div class="modal-backdrop" (click)="paymentModal = false">
+    <form
+      class="modal-card cashier-payment-modal"
+      (click)="$event.stopPropagation()"
+      (ngSubmit)="pay()"
+    >
+      <div class="modal-cajero">
+
+        <!-- COLUMNA IZQUIERDA -->
+        <aside class="payment-summary">
+
+          <div class="payment-detail-card">
+            <h3>Detalle y Cobro de {{ attentionLabel(selected) }}</h3>
+
+            <div class="consumed-header">
+              <span>Platos consumidos</span>
+              @if (paymentItems.length) {
+                <small>{{ paymentItems.length }} items</small>
+              }
+            </div>
+
+            @if (paymentItemsLoading) {
+              <p class="detail-state">Cargando detalle de consumo...</p>
+            } @else if (!paymentItems.length) {
+              <p class="detail-state">No hay platos registrados para esta atencion.</p>
+            } @else {
+              <div class="consumed-list">
+                @for (item of paymentItems; track item.key) {
+                  <div class="consumed-item">
+                    <div>
+                      <p>
+                        <strong>{{ item.cantidad }}x</strong>
+                        <span>{{ item.nombre }}</span>
+                      </p>
+                      <small>
+                        Unitario
+                        {{ item.precioUnitario | currency: "PEN" : "S/ " }}
+                      </small>
+                      @if (item.observaciones.length) {
+                        <small class="item-note">
+                          Nota: {{ item.observaciones.join(", ") }}
+                        </small>
+                      }
+                    </div>
+                    <strong>{{ item.subtotal | currency: "PEN" : "S/ " }}</strong>
+                  </div>
+                }
+              </div>
+            }
+
+            <div class="payment-totals">
+              <div class="row-line">
+                <span>Subtotal</span>
+                <strong>{{ paymentSubtotal() | currency: "PEN" : "S/ " }}</strong>
+              </div>
+              <div class="row-line">
+                <span>IGV (18%)</span>
+                <strong>{{ paymentIgv() | currency: "PEN" : "S/ " }}</strong>
+              </div>
+              <div class="row-line total">
+                <span>Total a pagar</span>
+                <strong>{{ payment.monto | currency: "PEN" : "S/ " }}</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group payment-methods">
+            <label>Método de pago</label>
+
+            <div class="toggle-group payment-toggle">
+              @for (metodo of metodos; track metodo.idMetodoPago) {
+                <input
+                  type="radio"
+                  name="payment-method"
+                  [id]="'pay-' + metodo.idMetodoPago"
+                  [ngModel]="payment.idMetodoPago"
+                  [value]="metodo.idMetodoPago"
+                  (ngModelChange)="setPaymentMethod($event)"
+                />
+
+                <label [for]="'pay-' + metodo.idMetodoPago">
+                  <i [attr.data-lucide]="paymentIcon(metodo)"></i>
+                  <span>{{ metodo.nombre }}</span>
+                </label>
+              }
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- COLUMNA DERECHA -->
+        <section class="payment-main">
+
+          <div class="payment-body">
+
+            <div class="payment-grid">
+              <div class="form-group">
+                <label>Monto a cobrar</label>
+                <input
+                  name="monto"
+                  type="number"
+                  step="0.10"
+                  min="0"
+                  [(ngModel)]="payment.monto"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label>Monto recibido</label>
+                <input
+                  name="recibido"
+                  type="number"
+                  step="0.10"
+                  min="0"
+                  inputmode="decimal"
+                  [(ngModel)]="payment.montoRecibido"
+                  required
+                />
+              </div>
+            </div>
+
+            <div
+              class="change-panel"
+              [class.pending]="
+                isCashPayment() &&
+                payment.montoRecibido < payment.monto
+              "
+            >
+              <span>
+                {{ isCashPayment() ? "Vuelto del cliente" : "Vuelto" }}
+              </span>
+
+              <strong>
+                {{ paymentChange() | currency: "PEN" : "S/ " }}
+              </strong>
+
+              @if (
+                isCashPayment() &&
+                payment.montoRecibido < payment.monto
+              ) {
+                <small>
+                  El monto recibido debe cubrir el total.
+                </small>
+              } @else if (!isCashPayment()) {
+                <small>
+                  Los pagos digitales no generan vuelto.
+                </small>
+              }
+            </div>
+
+            @if (needsPaymentReference()) {
+              <div class="form-group">
+                <label>Referencia de operación</label>
+                <input
+                  name="referencia"
+                  [(ngModel)]="payment.referencia"
+                  placeholder="Código o número de operación"
+                />
+              </div>
+            }
+
+            <div class="form-group">
+              <label>Tipo de comprobante</label>
+
+              <div class="toggle-group billing-toggle">
+                <input
+                  type="radio"
+                  id="bill-boleta"
+                  name="billing-type"
+                  [ngModel]="voucher.tipoComprobante"
+                  value="BOLETA"
+                  (ngModelChange)="setVoucherType('BOLETA')"
+                />
+                <label for="bill-boleta">Boleta</label>
+
+                <input
+                  type="radio"
+                  id="bill-factura"
+                  name="billing-type"
+                  [ngModel]="voucher.tipoComprobante"
+                  value="FACTURA"
+                  (ngModelChange)="setVoucherType('FACTURA')"
+                />
+                <label for="bill-factura">Factura</label>
+              </div>
+            </div>
+
+            @if (voucher.tipoComprobante === "FACTURA") {
+              <div class="payment-grid">
+                <div class="form-group">
+                  <label>RUC</label>
+                  <input
+                    name="ruc"
+                    [(ngModel)]="voucher.numeroDocumentoCliente"
+                    placeholder="RUC obligatorio"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label>Razón social</label>
+                  <input
+                    name="razon"
+                    [(ngModel)]="voucher.nombreRazonSocial"
+                    placeholder="Razón social obligatoria"
+                    required
+                  />
+                </div>
+              </div>
+            }
+
+          </div>
+
+          <div class="modal-actions payment-actions">
+            <button
+              class="ghost-btn"
+              type="button"
+              (click)="paymentModal = false"
+            >
+              Cancelar
+            </button>
+
+            <button
+              class="primary-btn"
+              type="submit"
+              [disabled]="!canRegisterPayment()"
+            >
+              Registrar pago
+            </button>
+          </div>
+
+        </section>
+
+      </div>
+    </form>
+  </div>
+}
+
+  @if (voucherModal && selected) {
+    <div class="modal-backdrop" (click)="voucherModal = false">
+      <form
+        class="modal-card clay"
+        (click)="$event.stopPropagation()"
+        (ngSubmit)="emitVoucher()"
+      >
+        <div class="section-head compact">
+          <h3>Emitir comprobante</h3>
+          <button
+            class="ghost-btn"
+            type="button"
+            (click)="voucherModal = false"
+          >
+            Cerrar
+          </button>
+        </div>
+        <div class="segmented full">
+          <button
+            type="button"
+            [class.active]="voucher.tipoComprobante === 'BOLETA'"
+            (click)="setVoucherType('BOLETA')"
+          >
+            Boleta
+          </button>
+          <button
+            type="button"
+            [class.active]="voucher.tipoComprobante === 'FACTURA'"
+            (click)="setVoucherType('FACTURA')"
+          >
+            Factura
+          </button>
+        </div>
+        @if (voucher.tipoComprobante === "FACTURA") {
+          <input
+            name="ruc"
+            [(ngModel)]="voucher.numeroDocumentoCliente"
+            placeholder="RUC obligatorio"
+            required
+          />
+          <input
+            name="razon"
+            [(ngModel)]="voucher.nombreRazonSocial"
+            placeholder="Razon social obligatoria"
+            required
+          />
+        } @else {
+          <p class="muted">
+            Boleta para consumidor final. DNI y nombre son opcionales, por eso
+            no se solicitan en caja.
+          </p>
+        }
+        <button class="primary-btn" type="submit">
+          Emitir {{ voucher.tipoComprobante }}
+        </button>
+      </form>
+    </div>
+  }
+
+  @if (lastVoucher) {
+    <article class="clay data-card">
+      <div class="section-head compact">
+        <h3>Vista de impresion</h3>
+        <button class="primary-btn" (click)="print()">Imprimir</button>
+      </div>
+      <div class="receipt-80">
+        <h2>ANTAQA CAFE</h2>
+        <p>
+          {{ lastVoucher.tipoComprobante }} {{ lastVoucher.serie }}-{{
+            lastVoucher.numero
+          }}
+        </p>
+        <p>{{ lastVoucher.fechaEmision | date: "short" }}</p>
+        <hr />
+        <p>
+          Cliente: {{ lastVoucher.nombreRazonSocial || "Consumidor final" }}
+        </p>
+        <p>Doc: {{ lastVoucher.numeroDocumentoCliente || "-" }}</p>
+        <hr />
+        <div class="row-line">
+          <span>Subtotal</span
+          ><strong>{{ lastVoucher.subtotal | currency: "PEN" : "S/ " }}</strong>
+        </div>
+        <div class="row-line">
+          <span>IGV 18%</span
+          ><strong>{{ lastVoucher.igv | currency: "PEN" : "S/ " }}</strong>
+        </div>
+        <div class="row-line total">
+          <span>Total</span
+          ><strong>{{ lastVoucher.total | currency: "PEN" : "S/ " }}</strong>
+        </div>
+        <p>Precios incluyen IGV.</p>
+      </div>
+    </article>
+  }
+</section>

@@ -1,0 +1,136 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div>
+      <h2>Control de Personal</h2>
+      <p>Registra personal, asigna roles de mesero, cocinao cajero y restablece contraseñas.</p>
+    </div>
+    <button class="primary-btn btn-sm" (click)="open()">
+      <i data-lucide="user-plus"></i>Registrar Empleado
+    </button>
+  </div>
+
+  <article class="clay data-card">
+    <div class="list-grid staff-grid">
+      @for (item of usuarios; track item.idUsuario) {
+        <div class="mini-card staff-card">
+          <div class="staff-row">
+            @if (item.fotoUrl) {
+              <img
+                class="avatar"
+                [src]="item.fotoUrl"
+                [alt]="item.nombres"/>
+            } @else {
+              <span class="avatar placeholder"
+                >{{ item.nombres[0] }}{{ item.apellidos[0] }}</span>
+            }
+            <div>
+              <strong>{{ item.nombres }} {{ item.apellidos }}</strong>
+              <small
+                >{{ item.rolNombre }} -
+                {{ item.activo ? "Activo" : "Inactivo" }}</small>
+            </div>
+          </div>
+          <div class="card-actions staff-botones-actions">
+            <button class="btn-sm" (click)="open(item)"><i data-lucide="pencil"></i>  </button>
+            <button
+              class="btn-sm"
+              (click)="disable(item)"
+              [disabled]="!item.activo">
+              Deshabilitar
+            </button>
+          </div>
+        </div>
+      }
+    </div>
+  </article>
+
+  @if (modalOpen) {
+    <div class="modal-backdrop" (click)="close()">
+      <form
+        class="modal-card clay pro-modal staff-modal"
+        (click)="$event.stopPropagation()"
+        (ngSubmit)="save()"
+      >
+        <div class="section-head modal-hero">
+          <div class="staff-modal-head">
+            @if (form.fotoUrl) {
+              <img
+                class="avatar large"
+                [src]="form.fotoUrl"
+                [alt]="form.nombres || 'Personal'"
+              />
+            } @else {
+              <span class="avatar large placeholder">{{
+                staffInitials
+              }}</span>
+            }
+            <div class="modal-title-block">
+              <h3>
+                {{ form.idUsuario ? "Editar personal" : "Registrar personal" }}
+              </h3>
+            </div>
+          </div>
+          <button type="button" class="close-modal" (click)="close()">
+            x
+          </button>
+        </div>
+        <div class="modal-body compact-form staff-form">
+          <label class="field"
+            ><span>Nombres</span
+            ><input name="nombres" [(ngModel)]="form.nombres" required
+          /></label>
+          <label class="field"
+            ><span>Apellidos</span
+            ><input name="apellidos" [(ngModel)]="form.apellidos" required
+          /></label>
+          <label class="field"
+            ><span>DNI</span
+            ><input name="dni" [(ngModel)]="form.dni" required
+          /></label>
+          <label class="field"
+            ><span>Telefono</span
+            ><input name="telefono" [(ngModel)]="form.telefono"
+          /></label>
+          <label class="field"
+            ><span>Correo</span
+            ><input name="correo" [(ngModel)]="form.correo" required
+          /></label>
+          <label class="field"
+            ><span>URL de foto</span
+            ><input name="fotoUrl" [(ngModel)]="form.fotoUrl"
+          /></label>
+          <label class="field"
+            ><span>Usuario</span
+            ><input name="username" [(ngModel)]="form.username" required
+          /></label>
+          <label class="field"
+            ><span>Contrasena</span
+            ><input
+              name="password"
+              [(ngModel)]="form.password"
+              [required]="!form.idUsuario"
+          /></label>
+          <label class="field"
+            ><span>Rol</span
+            ><select name="rol" [(ngModel)]="form.idRol" required>
+              @for (rol of roles; track rol.idRol) {
+                <option [ngValue]="rol.idRol">{{ rol.nombre }}</option>
+              }
+            </select></label
+          >
+          <label class="check switch-line"
+            ><input
+              type="checkbox"
+              name="activo"
+              [(ngModel)]="form.activo"
+            />
+            Usuario activo</label
+          >
+        </div>
+        <div class="modal-actions">
+          <button class="primary-btn btn-sm" type="submit">Guardar</button>
+        </div>
+      </form>
+    </div>
+  }
+</section>

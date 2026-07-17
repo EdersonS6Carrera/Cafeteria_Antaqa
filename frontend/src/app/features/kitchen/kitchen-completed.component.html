@@ -1,0 +1,13 @@
+<section class="panel-stack">
+  <div class="section-head hero-head"><div><small>Cocina</small><h2>Comandas completadas</h2><p>Atenciones que cocina dejo listas o que ya fueron entregadas.</p></div><button class="primary-btn" (click)="load()">Actualizar</button></div>
+  <article class="clay data-card">
+    <div class="list-grid">
+      @for (cmd of comandas; track cmd.idComanda) {
+        <div class="mini-card accent-card">
+          <strong>#{{ cmd.idComanda }} · {{ cmd.mesaNumero ? 'Mesa ' + cmd.mesaNumero : 'Para llevar' }}</strong>
+          <small>{{ cmd.estado }} · Lista: {{ cmd.fechaLista | date:'short' }} · Entrega: {{ cmd.fechaEntrega ? (cmd.fechaEntrega | date:'short') : 'Pendiente' }}</small>
+        </div>
+      }
+    </div>
+  </article>
+</section>

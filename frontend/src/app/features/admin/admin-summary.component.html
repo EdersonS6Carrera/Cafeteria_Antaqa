@@ -1,0 +1,30 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div><small>Administrador</small><h2>Resumen del negocio</h2><p>Indicadores para decidir rapido durante el turno.</p></div>
+    <button class="primary-btn" (click)="load()">Actualizar</button>
+  </div>
+
+  <div class="metric-grid">
+    <article class="metric coffee"><small>Ventas historicas</small><strong>{{ dashboard.totalVentas | currency:'PEN':'S/ ' }}</strong></article>
+    <article class="metric amber"><small>Ventas de hoy</small><strong>{{ dashboard.ventasHoy | currency:'PEN':'S/ ' }}</strong></article>
+    <article class="metric sage"><small>Mesas activas</small><strong>{{ dashboard.mesasActivas }}</strong></article>
+    <article class="metric berry"><small>Comandas pendientes</small><strong>{{ dashboard.comandasPendientes }}</strong></article>
+  </div>
+
+  <div class="two-col">
+    <article class="clay data-card">
+      <h3>Productos mas vendidos</h3>
+      @if (!dashboard.productosMasVendidos.length) { <p class="muted">Aun no hay ventas confirmadas.</p> }
+      @for (item of dashboard.productosMasVendidos; track item.nombre) {
+        <div class="row-line"><span>{{ item.nombre }}</span><strong>{{ item.cantidad }}</strong></div>
+      }
+    </article>
+    <article class="clay data-card">
+      <h3>Metodos de pago</h3>
+      @if (!dashboard.ventasPorMetodoPago.length) { <p class="muted">Aun no hay pagos registrados.</p> }
+      @for (item of dashboard.ventasPorMetodoPago; track item.metodo) {
+        <div class="row-line"><span>{{ item.metodo }}</span><strong>{{ item.total | currency:'PEN':'S/ ' }}</strong></div>
+      }
+    </article>
+  </div>
+</section>

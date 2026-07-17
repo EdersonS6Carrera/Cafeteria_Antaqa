@@ -1,0 +1,168 @@
+{
+  "input": "C:\\Users\\Acer\\Downloads\\Formato de Informe de EFSRT IV_Sistemas_Proyecto_Productivo (1).DOCX",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 117,
+  "direct_paragraph_formatting_paragraphs": 144,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "CAP\u00cdTULO 3. Conclusiones y Recomendaciones",
+      "style": "Normal"
+    },
+    {
+      "para_index": 9,
+      "text": "INTRODUCCI\u00d3N",
+      "style": "Title"
+    },
+    {
+      "para_index": 36,
+      "text": "CAP\u00cdTULO 1",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 37,
+      "text": "DESARROLLO E IMPLEMENTACI\u00d3N DEL SISTEMA",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 39,
+      "text": "1.1. DESCRIPCI\u00d3N DEL SISTEMA ELEGIDO",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 42,
+      "text": "1.2. CONFIGURACI\u00d3N DEL ENTORNO DE DESARROLLO",
+      "style": "Normal"
+    },
+    {
+      "para_index": 45,
+      "text": "1.3. ESTRUCTURACI\u00d3N DEL PROYECTO Y CONTROL DE VERSIONES",
+      "style": "Normal"
+    },
+    {
+      "para_index": 48,
+      "text": "1.4. DESARROLLO DEL BACKEND",
+      "style": "Normal"
+    },
+    {
+      "para_index": 50,
+      "text": "1.5. DESARROLLO DEL FRONTEND",
+      "style": "Normal"
+    },
+    {
+      "para_index": 53,
+      "text": "1.6. INTEGRACI\u00d3N DE M\u00d3DULOS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 56,
+      "text": "1.7. VALIDACI\u00d3N DE DATOS Y MANEJO DE ERRORES",
+      "style": "Normal"
+    },
+    {
+      "para_index": 59,
+      "text": "1.8. IMPLEMENTACI\u00d3N DE LA SEGURIDAD Y AUTENTICACI\u00d3N",
+      "style": "Normal"
+    },
+    {
+      "para_index": 75,
+      "text": "CAP\u00cdTULO 2",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 76,
+      "text": "PRUEBAS, OPTIMIZACI\u00d3N Y DESPLIEGUE",
+      "style": "List Paragraph"
+    },
+    {
+      "para_index": 83,
+      "text": "2.1. PRUEBAS UNITARIAS, DE INTEGRACI\u00d3N Y DE ACEPTACI\u00d3N",
+      "style": "Normal"
+    },
+    {
+      "para_index": 86,
+      "text": "2.2. REPORTE DE ERRORES ",
+      "style": "Normal"
+    },
+    {
+      "para_index": 89,
+      "text": "2.3. OPTIMIZACI\u00d3N DEL RENDIMIENTO",
+      "style": "Normal"
+    },
+    {
+      "para_index": 92,
+      "text": "2.4. PRUEBAS DE USUARIO (UAT)",
+      "style": "Normal"
+    },
+    {
+      "para_index": 95,
+      "text": "2.5. DOCUMENTACI\u00d3N T\u00c9CNICA Y MANUAL DE USUARIO",
+      "style": "Normal"
+    },
+    {
+      "para_index": 98,
+      "text": "2.6. DESPLIEGUE DEL SISTEMA",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "CAP\u00cdTULO 3. Conclusiones y Recomendaciones",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "text": "3.1.\tConclusiones\t18",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "3.2.\tRecomendaciones\t19",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "CAP\u00cdTULO ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 1,
+        "run_text": "3",
+        "style": "Normal"
+      },
+      {
+        "para_index": 1,
+        "run_text": ". Conclusiones y Recomendaciones",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "3",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": ".1.",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

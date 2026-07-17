@@ -1,0 +1,15 @@
+<section class="panel-stack">
+  <div class="section-head hero-head"><div><small>Cajero</small><h2>Mis cobros</h2><p>Pagos registrados por tu usuario en turnos de caja.</p></div><button class="primary-btn" (click)="load()">Actualizar</button></div>
+  <article class="clay data-card">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Fecha</th><th>Atencion</th><th>Metodo</th><th>Monto</th><th>Recibido</th><th>Vuelto</th><th>Referencia</th></tr></thead>
+        <tbody>
+          @for (pago of pagos; track pago.idPago) {
+            <tr><td>{{ pago.fechaPago | date:'short' }}</td><td>#{{ pago.idAtencion }}</td><td>{{ pago.metodoPagoNombre }}</td><td>{{ pago.monto | currency:'PEN':'S/ ' }}</td><td>{{ pago.montoRecibido | currency:'PEN':'S/ ' }}</td><td>{{ pago.vuelto | currency:'PEN':'S/ ' }}</td><td>{{ pago.referencia || '-' }}</td></tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>

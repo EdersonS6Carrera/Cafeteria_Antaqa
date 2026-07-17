@@ -1,0 +1,27 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div><small>Administrador</small><h2>Reportes de ventas</h2><p>Detalle de comprobantes, cajeros, clientes e importes.</p></div>
+    <button class="primary-btn" (click)="load()">Actualizar</button>
+  </div>
+  <article class="clay data-card">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Fecha</th><th>Tipo</th><th>Numero</th><th>Cliente</th><th>Cajero</th><th>Subtotal</th><th>IGV</th><th>Total</th></tr></thead>
+        <tbody>
+          @for (sale of sales; track sale['id_comprobante']) {
+            <tr>
+              <td>{{ sale['fecha_emision'] | date:'short' }}</td>
+              <td>{{ sale['tipo_comprobante'] }}</td>
+              <td>{{ sale['serie'] }}-{{ sale['numero'] }}</td>
+              <td>{{ sale['nombre_razon_social'] || sale['numero_documento_cliente'] || 'Consumidor final' }}</td>
+              <td>{{ sale['cajero_nombre'] }}</td>
+              <td>{{ sale['subtotal'] | currency:'PEN':'S/ ' }}</td>
+              <td>{{ sale['igv'] | currency:'PEN':'S/ ' }}</td>
+              <td><strong>{{ sale['total'] | currency:'PEN':'S/ ' }}</strong></td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>

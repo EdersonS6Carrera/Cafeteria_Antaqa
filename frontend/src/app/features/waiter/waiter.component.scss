@@ -1,0 +1,86 @@
+.mesero-titles h2{
+    font-weight: 600;
+}
+.table-card span{
+    color: white;
+    font-size: 0.8rem;
+}
+
+.detalles-mesa{
+    color: var(--expresso) !important;
+}
+
+.table-icon{
+    background-color: #0E9D6E;
+    width: 50px;
+    height: 50px;
+}
+.table-card{
+    border: 1px solid rgba(0, 0, 255, 0.404);
+    max-width: 180px;
+    height: 150px;
+}
+
+.card-grid{
+    padding: 10px 5px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+
+}
+
+@media (max-width: 720px){
+    .card-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+.product-grid{
+    border: 2px solid red;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.data-card{
+    border: solid 2px green;;
+}
+
+.product-card{
+    border: solid 2px purple;
+}
+
+.product-card strong{
+    font-size: 0.8rem;
+}
+.product-card b{
+    color: var(--caramel);
+    font-size: 0.9rem;
+}
+.product-card button{
+    color: white;
+    background-color: var(--caramel);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+}
+
+.two-col{
+    border: solid 2px purple;
+}
+
+.cancelar-atencion{
+    background-color: var(--danger);
+    color: white;
+}
+.cancelar-atencion:hover{
+    background-color: #e21818;
+}
+
+.btn-cobro{
+    background-color: var(--verde);
+    color: white;
+}
+.btn-cobro:hover{
+    background-color: #0E9D6E;
+}

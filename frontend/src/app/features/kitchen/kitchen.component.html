@@ -1,0 +1,41 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div>
+      <small>Cocina</small>
+      <h2>Comandas en tiempo real</h2>
+      <p>
+        Prioriza pendientes, avanza estados y deja trazabilidad de preparacion.
+      </p>
+    </div>
+  </div>
+  <div class="kanban">
+    @for (state of states; track state.key) {
+      <article class="clay lane">
+        <h3>{{ state.label }}</h3>
+        @for (cmd of byState(state.key); track cmd.idComanda) {
+          <div class="kitchen-ticket">
+            <strong
+              >#{{ cmd.idComanda }} ·
+              {{
+                cmd.mesaNumero ? "Mesa " + cmd.mesaNumero : "Para llevar"
+              }}</strong
+            >
+            <small
+              >{{ cmd.fechaGeneracion | date: "shortTime" }} ·
+              {{ cmd.meseroNombres }}</small
+            >
+            @for (det of cmd.detalles || []; track det.nombreProducto) {
+              <p>
+                {{ det.cantidad }} x {{ det.nombreProducto }}
+                <em>{{ det.observacion }}</em>
+              </p>
+            }
+            <button class="primary-btn" (click)="next(cmd)">
+              {{ nextLabel(cmd.estado) }}
+            </button>
+          </div>
+        }
+      </article>
+    }
+  </div>
+</section>

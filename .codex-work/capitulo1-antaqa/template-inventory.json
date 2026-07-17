@@ -1,0 +1,8036 @@
+{
+  "reference": "C:\\Users\\Acer\\Downloads\\Formato de Informe de EFSRT IV_Sistemas_Proyecto_Productivo (1).DOCX",
+  "sha256": "e47d8142aa031e70d10bbe8d49626b08cba651d10dd9940d79d7529d081ad453",
+  "size": 72105,
+  "parts": [
+    {
+      "path": "_rels/.rels",
+      "size": 737,
+      "sha256": "c30fe099dbcfed4ecc4ae544ccf82f432c8d3bb665e2a301df283738b196d803"
+    },
+    {
+      "path": "word/document.xml",
+      "size": 153320,
+      "sha256": "c0f6d16a310dcebe936bfb6f9220b4ae7c465ebeb564053965eb3c5b3e36e00d"
+    },
+    {
+      "path": "word/_rels/document.xml.rels",
+      "size": 2175,
+      "sha256": "52a41e18422a7b1121d76990ec30272cada9f452ea0c716a8992b0e8268a219a"
+    },
+    {
+      "path": "word/footnotes.xml",
+      "size": 2966,
+      "sha256": "5695298f55af491aa606f3413a628e36fc08ccc1e102a1c837c5cbb7f135242b"
+    },
+    {
+      "path": "word/endnotes.xml",
+      "size": 2960,
+      "sha256": "1e72e4e99919feec38017ecc4a86b42fbce1957957fd28feda41f736c7ff97c1"
+    },
+    {
+      "path": "word/header1.xml",
+      "size": 10575,
+      "sha256": "29ebd1e81c4cc604686fd785ac968cf7ccc429b0ef9cb07ba2058449ed09e687"
+    },
+    {
+      "path": "word/footer1.xml",
+      "size": 9010,
+      "sha256": "fcd747c82bf8d875624e3f33223693704307b1361d15b7c8cd8378744142ffbe"
+    },
+    {
+      "path": "word/_rels/header1.xml.rels",
+      "size": 289,
+      "sha256": "94bca6aec3177c3b64686e1248ecfb39e9750dc067c2274af33e6b442d1f6617"
+    },
+    {
+      "path": "word/media/image1.png",
+      "size": 2871,
+      "sha256": "4ef560c74476f6083c94f682e7f68a422ea5fd91ab8c0caaff799615b9b8a1e2"
+    },
+    {
+      "path": "word/theme/theme1.xml",
+      "size": 6998,
+      "sha256": "e4a78687946352fdbf900765ac4fedc2df7718a6fe41ece53d2210706374678c"
+    },
+    {
+      "path": "word/settings.xml",
+      "size": 11485,
+      "sha256": "fde01019f64fd0e1c92891648a37ccd9de06430216194070af502de079fc1619"
+    },
+    {
+      "path": "customXml/item1.xml",
+      "size": 306,
+      "sha256": "6484d95a7eb59c4beac874cc1fae10b7f7f4cfb7caeb09dfc375ad3ac4ad6ba0"
+    },
+    {
+      "path": "customXml/itemProps1.xml",
+      "size": 341,
+      "sha256": "eaabedbf83a08d37aaf36201d0353ee5aa40ade41429680dfc87478c00954f7a"
+    },
+    {
+      "path": "customXml/item2.xml",
+      "size": 14789,
+      "sha256": "585b2d0cefe6ab5a58510b72629297e2e054a70b37354e95b7fa0b6ac361c639"
+    },
+    {
+      "path": "customXml/itemProps2.xml",
+      "size": 1149,
+      "sha256": "d018e2bf1d6ae3a6185979259c2e2fb1a7148643d77d31402e19f44a14dc3043"
+    },
+    {
+      "path": "customXml/item3.xml",
+      "size": 219,
+      "sha256": "5efcaf9ad70d9c29f406ee438f8f428b021a881d2c5afff0e53b00b1f67ae51e"
+    },
+    {
+      "path": "customXml/itemProps3.xml",
+      "size": 335,
+      "sha256": "d695062d2ad15cfb22e4b342075e7649a3389838170527f4804dfa827bdd80d5"
+    },
+    {
+      "path": "customXml/item4.xml",
+      "size": 669,
+      "sha256": "3ca47f20b075a49750fe01c8ac7b2af7e598651ddce58c3e5aa8e6d90a1a3f7d"
+    },
+    {
+      "path": "customXml/itemProps4.xml",
+      "size": 547,
+      "sha256": "eefdf2b4db7018b05d9081681fc4f7b679e67233e3e5d95fb93fbfa798970e0b"
+    },
+    {
+      "path": "word/numbering.xml",
+      "size": 92945,
+      "sha256": "d20f47ff85c758d38d91089fcb24e6dce3430c7d6ed5ce6e16c3fe5394710e35"
+    },
+    {
+      "path": "word/styles.xml",
+      "size": 52704,
+      "sha256": "813149d76176644c7da95d96c18cd8b27d3af7b314e1464c6af6832f21190e72"
+    },
+    {
+      "path": "word/webSettings.xml",
+      "size": 3319,
+      "sha256": "c4ca60598f76a341a26cde2928cafad30e8921b71fcaaae0b38b68c6a26fd18d"
+    },
+    {
+      "path": "word/fontTable.xml",
+      "size": 3056,
+      "sha256": "a52ecb706d9b5a82ed9cf3535cd8ea3be7f55a68b38cd67df8f96672d2a31f10"
+    },
+    {
+      "path": "docProps/core.xml",
+      "size": 690,
+      "sha256": "9c126bfe9e59027a3b65c08c780be855d01cf079b18be066eb8e99b203a131db"
+    },
+    {
+      "path": "docProps/app.xml",
+      "size": 674,
+      "sha256": "b31a2ded7226771256035400b0ec547f67a24abda5551b7c6a37cf1be232bcae"
+    },
+    {
+      "path": "docProps/custom.xml",
+      "size": 402,
+      "sha256": "491f72142b5e38249503af4b99c01a153f8ff34de96cb585e39ef8337bdd4259"
+    },
+    {
+      "path": "customXml/_rels/item1.xml.rels",
+      "size": 296,
+      "sha256": "80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0"
+    },
+    {
+      "path": "customXml/_rels/item2.xml.rels",
+      "size": 296,
+      "sha256": "2a6aee4c8a9714223a3568077411a0c82d11b484b1c9ab93a19d50b99c57baa5"
+    },
+    {
+      "path": "customXml/_rels/item3.xml.rels",
+      "size": 296,
+      "sha256": "3aa4054f7f463c6d441102c960783aa7f937d6945a0a885b624a66aafaeedb6c"
+    },
+    {
+      "path": "customXml/_rels/item4.xml.rels",
+      "size": 296,
+      "sha256": "3c0d4d955517fe8112c945b1e56f63d5bef3c0005ccb627e40acda432e1cdc1d"
+    },
+    {
+      "path": "[Content_Types].xml",
+      "size": 2673,
+      "sha256": "06bc4d2a366093ad454e82cd2baa932755ad5cb7b9eb4d80aa7aa40d8647ba0e"
+    }
+  ],
+  "paragraphs": [
+    {
+      "part": "word/document.xml",
+      "index": 1,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[1]",
+      "text": " ESCUELA DE EDUCACIÓN SUPERIOR TECNOLÓGICA PRIVADA LA PONTIFICIA",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": " ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "ESCUELA DE EDUCACIÓN SUPERIOR TECNOLÓGICA PRIVADA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": " LA PONTIFICIA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 2,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[2]",
+      "text": "Informe Ejecutivo de Experiencias Formativas en Situaciones Reales de Trabajo IV",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "Informe ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "Ejecutivo ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "de Experiencias Formativas en Situaciones Reales de Trabajo",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": " I",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "V",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 3,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[3]",
+      "text": "en la modalidad de Proyecto Productivo y/o Proyecto de Innovación",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "en la modalidad de Proyecto ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "Productivo y/o Proyecto de Innovación",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 4,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[4]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 5,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[5]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 6,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[6]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "20",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 7,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[7]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 8,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[8]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 9,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[9]",
+      "text": "Informe Ejecutivo de Experiencias Formativas en Situaciones Reales de Trabajo IV",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "Informe Ejecutivo de Experiencias Formativas en Situaciones Reales de Trabajo",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": " ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "IV",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 10,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[10]",
+      "text": "de la carrera profesional de Ingeniería de Sistemas de Información",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "de la carrera profesional de",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": " Ingeniería de Sistemas de Información",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 11,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[11]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 12,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[12]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 13,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[13]",
+      "text": "Informe correspondiente al Módulo Formativo IV denominado",
+      "deleted_text": "",
+      "style": "Textoindependiente3",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "Informe correspondiente al Módulo Formativo ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "I",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "V",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": " ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "denominado",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 14,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[14]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Textoindependiente3",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 15,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[15]",
+      "text": "IMPLEMENTACIÓN DE PRUEBAS DE SOFTWARE",
+      "deleted_text": "",
+      "style": "Textoindependiente3",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": "0",
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "IMPLEMENTACIÓN DE PRUEBAS DE SOFTWARE",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 16,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[16]",
+      "text": "(NOMBRE DEL SISTEMA ELEGIDO)",
+      "deleted_text": "",
+      "style": "Textoindependiente3",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "(NOMBRE DEL SISTEMA ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": "FF0000"
+        },
+        {
+          "index": 2,
+          "text": "ELEGIDO",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": "FF0000"
+        },
+        {
+          "index": 3,
+          "text": ")",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": "FF0000"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 17,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[17]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Textoindependiente3",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 18,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[18]",
+      "text": "desarrollado por el estudiante",
+      "deleted_text": "",
+      "style": "Textoindependiente3",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "desarrollado por el estudiante",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 19,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[19]",
+      "text": "APELLIDOS Y NOMBRES DEL ALUMNO (EN MAYÚSCULAS)",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "APELLIDOS Y NOMBRES DEL ALUMNO ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": "0000FF"
+        },
+        {
+          "index": 2,
+          "text": "(EN MAYÚSCULAS)",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": "FF0000"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 20,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[20]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 21,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[21]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 22,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[22]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 23,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[23]",
+      "text": "Huamanga, (indicar el mes) del 2026",
+      "deleted_text": "",
+      "style": "TDC4",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": null,
+        "line": null,
+        "line_rule": null
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "Huamanga, ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "(indicar el mes)",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": "0000CC"
+        },
+        {
+          "index": 4,
+          "text": " del 202",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "6",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 24,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[24]",
+      "text": "ÍNDICE",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "ÍNDICE",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 25,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[25]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 26,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[26]",
+      "text": "Introducción3",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "Introducción",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "3",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 27,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[27]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 28,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[28]",
+      "text": "CAPÍTULO 1. Desarrollo e Implementación del Sistema",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CAPÍTULO 1. ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "Desarrollo e Implementación del Sistema",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 29,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[29]",
+      "text": "1.1.Descripción del sistema elegido5",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.1.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Descripción ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "del sistema elegido",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "5",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 30,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[30]",
+      "text": "1.2.Configuración del entorno de desarrollo6",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "2",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Configuración del entorno de desarrollo",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "6",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 31,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[31]",
+      "text": "1.3.Estructuración del proyecto y control de versiones7",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.3.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Estructuración del proyecto y control de versiones",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "7",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 32,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[32]",
+      "text": "1.4.Desarrollo del Backend8",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "4",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Desarrollo del Backend",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "8",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 33,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[33]",
+      "text": "1.5.Desarrollo del Frontend9",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.5.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Desarrollo del Frontend",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "9",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 34,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[34]",
+      "text": "1.6.Integración de Módulos10",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.6.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Integración de Módulos",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "10",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 35,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[35]",
+      "text": "1.7.Validación de datos y manejo de errores10",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.7.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Validación de datos y manejo de errores",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "10",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 36,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[36]",
+      "text": "1.8.Implementación de la Seguridad y Autenticación 11",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.8.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Implementación de la Seguridad y Autenticación ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "11",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 37,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[37]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 38,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[38]",
+      "text": "CAPÍTULO 2. Pruebas, Optimización y Despliegue",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CAPÍTULO ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "2",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "Pruebas, Optimización y Despliegue",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 39,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[39]",
+      "text": "2.1.Pruebas unitarias, de integración y de aceptación11",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "Pruebas unitarias, de integración y de aceptación",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "11",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 40,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[40]",
+      "text": "2.2.Reporte de errores12",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "2",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Reporte de errores",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 8,
+          "text": "2",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 41,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[41]",
+      "text": "2.3.Optimización del rendimiento12",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "3",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Optimización del rendimiento",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 8,
+          "text": "2",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 42,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[42]",
+      "text": "2.4.Pruebas de usuario (UAT)13",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "4",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Pruebas de usuario (UAT)",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 8,
+          "text": "3",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 43,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[43]",
+      "text": "2.5.Documentación técnica y manual de usuario14",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "5",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Documentación técnica y manual de usuario",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 8,
+          "text": "4",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 44,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[44]",
+      "text": "2.6.Despliegue del sistema14",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "6",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ".",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "Despliegue del sistema",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "14",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 45,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[45]",
+      "text": "2.7Entrega y puesta en marcha15",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.7",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "Entrega y puesta en marcha",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "5",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 46,
+      "path": "/w:document/w:body/w:sdt/w:sdtContent/w:p[46]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 47,
+      "path": "/w:document/w:body/w:p[1]",
+      "text": "CAPÍTULO 3. Conclusiones y Recomendaciones",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CAPÍTULO ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "3",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". Conclusiones y Recomendaciones",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 48,
+      "path": "/w:document/w:body/w:p[2]",
+      "text": "3.1.Conclusiones18",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "3",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": ".1.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "Conclusiones",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "1",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 7,
+          "text": "8",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 49,
+      "path": "/w:document/w:body/w:p[3]",
+      "text": "3.2.Recomendaciones19",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "3",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": ".2.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "Recomendaciones",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        },
+        {
+          "index": 6,
+          "text": "19",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "26",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 50,
+      "path": "/w:document/w:body/w:p[4]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 51,
+      "path": "/w:document/w:body/w:p[5]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 52,
+      "path": "/w:document/w:body/w:p[6]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 53,
+      "path": "/w:document/w:body/w:p[7]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 54,
+      "path": "/w:document/w:body/w:p[8]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 55,
+      "path": "/w:document/w:body/w:p[9]",
+      "text": "INTRODUCCIÓN",
+      "deleted_text": "",
+      "style": "Ttulo",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "INTRODUCCIÓN",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": "auto"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 56,
+      "path": "/w:document/w:body/w:p[10]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 57,
+      "path": "/w:document/w:body/w:p[11]",
+      "text": "[El participante deberá presentar en forma resumida, los diversos aspectos que componen el presente trabajo. Se busca hacer un planteamiento claro y ordenado del tema, su importancia, de sus implicancias, así como la forma como se ha creído conveniente abordar el estudio de sus diferentes elementos.",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El participante deberá presentar en forma resumida, los diversos aspectos que componen el presente trabajo. Se busca hacer un planteamiento claro y ordenado del tema, su importancia, de sus implicancias, así como la forma como se ha creído conveniente abordar el estudio de sus diferentes elementos.",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 58,
+      "path": "/w:document/w:body/w:p[12]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 59,
+      "path": "/w:document/w:body/w:p[13]",
+      "text": "La introducción debe contener de forma muy resumida los aspectos tratados en el presente informe]. ",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "La introducción debe contener de forma muy resumida los aspectos tratados en el presente informe",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        },
+        {
+          "index": 2,
+          "text": "]. ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 60,
+      "path": "/w:document/w:body/w:p[14]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 61,
+      "path": "/w:document/w:body/w:p[15]",
+      "text": "La introducción no debe tener una extensión mayor a 1 página.",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "La introducción no debe tener una extensión mayor a 1 página.",
+          "bold": false,
+          "italic": true,
+          "font": null,
+          "size_half_points": "24",
+          "color": "FF0000"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 62,
+      "path": "/w:document/w:body/w:p[16]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 63,
+      "path": "/w:document/w:body/w:p[17]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 64,
+      "path": "/w:document/w:body/w:p[18]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 65,
+      "path": "/w:document/w:body/w:p[19]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 66,
+      "path": "/w:document/w:body/w:p[20]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 67,
+      "path": "/w:document/w:body/w:p[21]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 68,
+      "path": "/w:document/w:body/w:p[22]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 69,
+      "path": "/w:document/w:body/w:p[23]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 70,
+      "path": "/w:document/w:body/w:p[24]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 71,
+      "path": "/w:document/w:body/w:p[25]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 72,
+      "path": "/w:document/w:body/w:p[26]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 73,
+      "path": "/w:document/w:body/w:p[27]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 74,
+      "path": "/w:document/w:body/w:p[28]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 75,
+      "path": "/w:document/w:body/w:p[29]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 76,
+      "path": "/w:document/w:body/w:p[30]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 77,
+      "path": "/w:document/w:body/w:p[31]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 78,
+      "path": "/w:document/w:body/w:p[32]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 79,
+      "path": "/w:document/w:body/w:p[33]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 80,
+      "path": "/w:document/w:body/w:p[34]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 81,
+      "path": "/w:document/w:body/w:p[35]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 82,
+      "path": "/w:document/w:body/w:p[36]",
+      "text": "CAPÍTULO 1",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CAPÍTULO 1",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 83,
+      "path": "/w:document/w:body/w:p[37]",
+      "text": "DESARROLLO E IMPLEMENTACIÓN DEL SISTEMA",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "390",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "DESARROLLO E IMPLEMENTACIÓN DEL SISTEMA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 84,
+      "path": "/w:document/w:body/w:p[38]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 85,
+      "path": "/w:document/w:body/w:p[39]",
+      "text": "1.1. DESCRIPCIÓN DEL SISTEMA ELEGIDO",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.1. ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "DESCRIPCIÓN DEL SISTEMA ELEGIDO",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 86,
+      "path": "/w:document/w:body/w:p[40]",
+      "text": "[En este acápite el estudiante debe describir el sistema que será desarrollado o implementado, indicando su propósito, módulos principales, usuarios involucrados y problema que resuelve dentro de la organización. Debe evidenciar la relación directa con los requerimientos definidos en EFSRT III.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este acápite el estudiante debe describir el sistema que será desarrollado o implementado, indicando su propósito, módulos principales, usuarios involucrados y problema que resuelve dentro de la organización. Debe evidenciar la relación directa con los requerimientos definidos en EFSRT III.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 87,
+      "path": "/w:document/w:body/w:p[41]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 88,
+      "path": "/w:document/w:body/w:p[42]",
+      "text": "1.2. CONFIGURACIÓN DEL ENTORNO DE DESARROLLO",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "2",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "CONFIGURACIÓN DEL ENTORNO DE DESARROLLO",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 89,
+      "path": "/w:document/w:body/w:p[43]",
+      "text": "[El estudiante debe detallar las herramientas utilizadas para el desarrollo del sistema, tales como lenguaje de programación, framework, gestor de base de datos, IDE, librerías y dependencias. Debe explicar el proceso de instalación, configuración y preparación del entorno de trabajo.]",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe detallar las herramientas utilizadas para el desarrollo del sistema, tales como lenguaje de programación, framework, gestor de base de datos, IDE, librerías y dependencias. Debe explicar el proceso de instalación, configuración y preparación del entorno de trabajo.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 90,
+      "path": "/w:document/w:body/w:p[44]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": "709",
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 91,
+      "path": "/w:document/w:body/w:p[45]",
+      "text": "1.3. ESTRUCTURACIÓN DEL PROYECTO Y CONTROL DE VERSIONES",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "3",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "ESTRUCTURACIÓN DEL PROYECTO Y CONTROL DE VERSIONES",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 92,
+      "path": "/w:document/w:body/w:p[46]",
+      "text": "[En este apartado se debe describir la estructura del proyecto (carpetas, capas, módulos, arquitectura aplicada) y el uso de herramientas de control de versiones como Git. Se debe evidenciar la gestión de repositorios, ramas y control de cambios.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este apartado se debe describir la estructura del proyecto (carpetas, capas, módulos, arquitectura aplicada) y el uso de herramientas de control de versiones como Git. Se debe evidenciar la gestión de repositorios, ramas y control de cambios.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 93,
+      "path": "/w:document/w:body/w:p[47]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 94,
+      "path": "/w:document/w:body/w:p[48]",
+      "text": "1.4. DESARROLLO DEL BACKEND",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "4",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "DESARROLLO DEL BACKEND",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 95,
+      "path": "/w:document/w:body/w:p[49]",
+      "text": "[El estudiante debe explicar el desarrollo de la lógica de negocio del sistema, incluyendo controladores, servicios, modelos, acceso a base de datos y APIs. Debe evidenciar la implementación de funcionalidades definidas en los requisitos.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe explicar el desarrollo de la lógica de negocio del sistema, incluyendo controladores, servicios, modelos, acceso a base de datos y APIs. Debe evidenciar la implementación de funcionalidades definidas en los requisitos.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 96,
+      "path": "/w:document/w:body/w:p[50]",
+      "text": "1.5. DESARROLLO DEL FRONTEND",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": ".",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "5",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "DESARROLLO DEL FRONTEND",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 97,
+      "path": "/w:document/w:body/w:p[51]",
+      "text": "[En este acápite se debe describir la construcción de la interfaz de usuario, incluyendo vistas, componentes, formularios y navegación. Debe demostrar coherencia con el diseño UX previamente planteado.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este acápite se debe describir la construcción de la interfaz de usuario, incluyendo vistas, componentes, formularios y navegación. Debe demostrar coherencia con el diseño UX previamente planteado.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 98,
+      "path": "/w:document/w:body/w:p[52]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 99,
+      "path": "/w:document/w:body/w:p[53]",
+      "text": "1.6. INTEGRACIÓN DE MÓDULOS",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "6",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "INTEGRACIÓN DE MÓDULOS",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 100,
+      "path": "/w:document/w:body/w:p[54]",
+      "text": "[El estudiante debe explicar cómo se integraron los distintos módulos del sistema (frontend, backend y base de datos), evidenciando la comunicación entre componentes y el funcionamiento completo del sistema.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe explicar cómo se integraron los distintos módulos del sistema (frontend, backend y base de datos), evidenciando la comunicación entre componentes y el funcionamiento completo del sistema.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 101,
+      "path": "/w:document/w:body/w:p[55]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 102,
+      "path": "/w:document/w:body/w:p[56]",
+      "text": "1.7. VALIDACIÓN DE DATOS Y MANEJO DE ERRORES",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "7",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "VALIDACIÓN DE DATOS Y MANEJO DE ERRORES",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 103,
+      "path": "/w:document/w:body/w:p[57]",
+      "text": "[En este apartado se debe describir cómo se implementaron mecanismos de validación de datos en formularios y servicios, así como el manejo adecuado de excepciones y mensajes de error para evitar fallas del sistema.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este apartado se debe describir cómo se implementaron mecanismos de validación de datos en formularios y servicios, así como el manejo adecuado de excepciones y mensajes de error para evitar fallas del sistema.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 104,
+      "path": "/w:document/w:body/w:p[58]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 105,
+      "path": "/w:document/w:body/w:p[59]",
+      "text": "1.8. IMPLEMENTACIÓN DE LA SEGURIDAD Y AUTENTICACIÓN",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "1.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "8",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "IMPLEMENTACIÓN DE LA SEGURIDAD Y AUTENTICACIÓN",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 106,
+      "path": "/w:document/w:body/w:p[60]",
+      "text": "[El estudiante debe explicar los mecanismos de seguridad aplicados, tales como autenticación de usuarios, autorización por roles, cifrado de contraseñas y protección contra accesos no autorizados. Debe evidenciar buenas prácticas de seguridad.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe explicar los mecanismos de seguridad aplicados, tales como autenticación de usuarios, autorización por roles, cifrado de contraseñas y protección contra accesos no autorizados. Debe evidenciar buenas prácticas de seguridad.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000CC"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 107,
+      "path": "/w:document/w:body/w:p[61]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 108,
+      "path": "/w:document/w:body/w:p[62]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 109,
+      "path": "/w:document/w:body/w:p[63]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 110,
+      "path": "/w:document/w:body/w:p[64]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 111,
+      "path": "/w:document/w:body/w:p[65]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 112,
+      "path": "/w:document/w:body/w:p[66]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 113,
+      "path": "/w:document/w:body/w:p[67]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 114,
+      "path": "/w:document/w:body/w:p[68]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 115,
+      "path": "/w:document/w:body/w:p[69]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 116,
+      "path": "/w:document/w:body/w:p[70]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 117,
+      "path": "/w:document/w:body/w:p[71]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 118,
+      "path": "/w:document/w:body/w:p[72]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 119,
+      "path": "/w:document/w:body/w:p[73]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 120,
+      "path": "/w:document/w:body/w:p[74]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 121,
+      "path": "/w:document/w:body/w:p[75]",
+      "text": "CAPÍTULO 2",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CAPÍTULO 2",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 122,
+      "path": "/w:document/w:body/w:p[76]",
+      "text": "PRUEBAS, OPTIMIZACIÓN Y DESPLIEGUE",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "PRUEBAS, OPTIMIZACIÓN Y DESPLIEGUE",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 123,
+      "path": "/w:document/w:body/w:p[77]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": "0",
+        "num_id": "32"
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 124,
+      "path": "/w:document/w:body/w:p[78]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": "0",
+        "num_id": "32"
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 125,
+      "path": "/w:document/w:body/w:p[79]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": "0",
+        "num_id": "32"
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 126,
+      "path": "/w:document/w:body/w:p[80]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": "0",
+        "num_id": "32"
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 127,
+      "path": "/w:document/w:body/w:p[81]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": "0",
+        "num_id": "32"
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 128,
+      "path": "/w:document/w:body/w:p[82]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 129,
+      "path": "/w:document/w:body/w:p[83]",
+      "text": "2.1. PRUEBAS UNITARIAS, DE INTEGRACIÓN Y DE ACEPTACIÓN",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.1. ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "PRUEBAS UNITARIAS, DE INTEGRACIÓN Y DE ACEPTACIÓN",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 130,
+      "path": "/w:document/w:body/w:p[84]",
+      "text": "[El estudiante debe describir las pruebas realizadas para verificar el correcto funcionamiento del sistema. Debe diferenciar pruebas unitarias, pruebas de integración y pruebas de aceptación, incluyendo evidencias o resultados obtenidos.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe describir las pruebas realizadas para verificar el correcto funcionamiento del sistema. Debe diferenciar pruebas unitarias, pruebas de integración y pruebas de aceptación, incluyendo evidencias o resultados obtenidos.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 131,
+      "path": "/w:document/w:body/w:p[85]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 132,
+      "path": "/w:document/w:body/w:p[86]",
+      "text": "2.2. REPORTE DE ERRORES ",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": ".",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "2",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "REPORTE DE ERRORES ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 133,
+      "path": "/w:document/w:body/w:p[87]",
+      "text": "[En este acápite se debe documentar los errores identificados durante el desarrollo y pruebas del sistema, describiendo su causa, impacto y solución aplicada.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este acápite se debe documentar los errores identificados durante el desarrollo y pruebas del sistema, describiendo su causa, impacto y solución aplicada.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 134,
+      "path": "/w:document/w:body/w:p[88]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 135,
+      "path": "/w:document/w:body/w:p[89]",
+      "text": "2.3. OPTIMIZACIÓN DEL RENDIMIENTO",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "3",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "OPTIMIZACIÓN DEL RENDIMIENTO",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 136,
+      "path": "/w:document/w:body/w:p[90]",
+      "text": "[El estudiante debe explicar las mejoras implementadas para optimizar el rendimiento del sistema, tales como consultas eficientes, reducción de tiempos de carga, uso de índices o mejoras en la arquitectura.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe explicar las mejoras implementadas para optimizar el rendimiento del sistema, tales como consultas eficientes, reducción de tiempos de carga, uso de índices o mejoras en la arquitectura.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 137,
+      "path": "/w:document/w:body/w:p[91]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 138,
+      "path": "/w:document/w:body/w:p[92]",
+      "text": "2.4. PRUEBAS DE USUARIO (UAT)",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "4",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "PRUEBAS DE USUARIO (UAT)",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 139,
+      "path": "/w:document/w:body/w:p[93]",
+      "text": "[En este apartado se debe describir la realización de pruebas con usuarios finales (User Acceptance Testing), incluyendo retroalimentación obtenida y ajustes realizados antes del despliegue definitivo.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este apartado se debe describir la realización de pruebas con usuarios finales (User Acceptance Testing), incluyendo retroalimentación obtenida y ajustes realizados antes del despliegue definitivo.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 140,
+      "path": "/w:document/w:body/w:p[94]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 141,
+      "path": "/w:document/w:body/w:p[95]",
+      "text": "2.5. DOCUMENTACIÓN TÉCNICA Y MANUAL DE USUARIO",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "5",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "DOCUMENTACIÓN TÉCNICA Y MANUAL DE USUARIO",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 142,
+      "path": "/w:document/w:body/w:p[96]",
+      "text": "[El estudiante debe presentar la documentación técnica del sistema (arquitectura, base de datos, dependencias) y un manual de usuario que explique de manera clara el uso del sistema para el personal de la empresa.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe presentar la documentación técnica del sistema (arquitectura, base de datos, dependencias) y un manual de usuario que explique de manera clara el uso del sistema para el personal de la empresa.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 143,
+      "path": "/w:document/w:body/w:p[97]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 144,
+      "path": "/w:document/w:body/w:p[98]",
+      "text": "2.6. DESPLIEGUE DEL SISTEMA",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2.",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "6",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": "DESPLIEGUE DEL SISTEMA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 145,
+      "path": "/w:document/w:body/w:p[99]",
+      "text": "[El estudiante debe describir el proceso de instalación y publicación del sistema en un entorno de producción o servidor (local o en la nube), indicando configuraciones necesarias y pasos realizados.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[El estudiante debe describir el proceso de instalación y publicación del sistema en un entorno de producción o servidor (local o en la nube), indicando configuraciones necesarias y pasos realizados.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 146,
+      "path": "/w:document/w:body/w:p[100]",
+      "text": "2.7. ENTREGA Y PUESTA EN MARCHA",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "2",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": ".",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "7",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": ". ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        },
+        {
+          "index": 5,
+          "text": "ENTREGA Y PUESTA EN MARCHA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 147,
+      "path": "/w:document/w:body/w:p[101]",
+      "text": "[En este acápite se debe describir la entrega formal del sistema a la empresa, incluyendo capacitación básica a usuarios, acta de conformidad y puesta en funcionamiento del sistema en el entorno real.]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[En este acápite se debe describir la entrega formal del sistema a la empresa, incluyendo capacitación básica a usuarios, acta de conformidad y puesta en funcionamiento del sistema en el entorno real.]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 148,
+      "path": "/w:document/w:body/w:p[102]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 149,
+      "path": "/w:document/w:body/w:p[103]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 150,
+      "path": "/w:document/w:body/w:p[104]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 151,
+      "path": "/w:document/w:body/w:p[105]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 152,
+      "path": "/w:document/w:body/w:p[106]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 153,
+      "path": "/w:document/w:body/w:p[107]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 154,
+      "path": "/w:document/w:body/w:p[108]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 155,
+      "path": "/w:document/w:body/w:p[109]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 156,
+      "path": "/w:document/w:body/w:p[110]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 157,
+      "path": "/w:document/w:body/w:p[111]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 158,
+      "path": "/w:document/w:body/w:p[112]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 159,
+      "path": "/w:document/w:body/w:p[113]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 160,
+      "path": "/w:document/w:body/w:p[114]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 161,
+      "path": "/w:document/w:body/w:p[115]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 162,
+      "path": "/w:document/w:body/w:p[116]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 163,
+      "path": "/w:document/w:body/w:p[117]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 164,
+      "path": "/w:document/w:body/w:p[118]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 165,
+      "path": "/w:document/w:body/w:p[119]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 166,
+      "path": "/w:document/w:body/w:p[120]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 167,
+      "path": "/w:document/w:body/w:p[121]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 168,
+      "path": "/w:document/w:body/w:p[122]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 169,
+      "path": "/w:document/w:body/w:p[123]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 170,
+      "path": "/w:document/w:body/w:p[124]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 171,
+      "path": "/w:document/w:body/w:p[125]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 172,
+      "path": "/w:document/w:body/w:p[126]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 173,
+      "path": "/w:document/w:body/w:p[127]",
+      "text": "CAPÍTULO 3",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CAPÍTULO 3",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 174,
+      "path": "/w:document/w:body/w:p[128]",
+      "text": "CONCLUSIONES Y RECOMENDACIONES",
+      "deleted_text": "",
+      "style": "Prrafodelista",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": "0",
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "CONCLUSIONES Y RECOMENDACIONES",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "28",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 175,
+      "path": "/w:document/w:body/w:p[129]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 176,
+      "path": "/w:document/w:body/w:p[130]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 177,
+      "path": "/w:document/w:body/w:p[131]",
+      "text": "3.1. CONCLUSIONES",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "3.1. CONCLUSIONES",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 178,
+      "path": "/w:document/w:body/w:p[132]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 179,
+      "path": "/w:document/w:body/w:p[133]",
+      "text": "[Las conclusiones deberán redactarse en un lenguaje claro y preciso; y tener siempre presente que deben estar referidas directamente a la realización de las experiencias formativas que ha realizado el estudiante. Se deben presentar como máximo 3 conclusiones]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[Las conclusiones deberán redactarse en un lenguaje claro y preciso; y tener siempre presente que deben estar referidas directamente a la realización de las experiencias formativas que ha realizado el estudiante. Se deben presentar como máximo 3 conclusiones]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 180,
+      "path": "/w:document/w:body/w:p[134]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 181,
+      "path": "/w:document/w:body/w:p[135]",
+      "text": "3.2. RECOMENDACIONES",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "3.2. RECOMENDACIONES",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 182,
+      "path": "/w:document/w:body/w:p[136]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 183,
+      "path": "/w:document/w:body/w:p[137]",
+      "text": "[Las recomendaciones deben estar referidas directamente a las experiencias formativas que se ha realizado. Estas recomendaciones deben presentarse como acciones de mejora referidas al proceso de realización de sus experiencias formativas, o a los procedimientos administrativos para la realización de las experiencias formativas. Se deben presentar como máximo 3 recomendaciones]",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "[Las recomendaciones deben estar referidas directamente a las experiencias formativas que se ha realizado. Estas recomendaciones deben presentarse como acciones de mejora referidas ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        },
+        {
+          "index": 2,
+          "text": "al proceso de realización de sus ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        },
+        {
+          "index": 3,
+          "text": "experiencias formativas, o a los procedimientos administrativos para la realización de las experiencias formativas. Se deben presentar como máximo 3 recomendaciones]",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "24",
+          "color": "0000FF"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 184,
+      "path": "/w:document/w:body/w:p[138]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 185,
+      "path": "/w:document/w:body/w:p[139]",
+      "text": "El capítulo 3 no debe tener una extensión mayor a 2 páginas.",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "El capítulo 3 no de",
+          "bold": false,
+          "italic": true,
+          "font": null,
+          "size_half_points": "24",
+          "color": "FF0000"
+        },
+        {
+          "index": 2,
+          "text": "be tener una extensión mayor a ",
+          "bold": false,
+          "italic": true,
+          "font": null,
+          "size_half_points": "24",
+          "color": "FF0000"
+        },
+        {
+          "index": 3,
+          "text": "2",
+          "bold": false,
+          "italic": true,
+          "font": null,
+          "size_half_points": "24",
+          "color": "FF0000"
+        },
+        {
+          "index": 4,
+          "text": " páginas.",
+          "bold": false,
+          "italic": true,
+          "font": null,
+          "size_half_points": "24",
+          "color": "FF0000"
+        }
+      ]
+    },
+    {
+      "part": "word/document.xml",
+      "index": 186,
+      "path": "/w:document/w:body/w:p[140]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 187,
+      "path": "/w:document/w:body/w:p[141]",
+      "text": "",
+      "deleted_text": "",
+      "style": "NormalWeb",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "both",
+      "spacing": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": "-1",
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/document.xml",
+      "index": 188,
+      "path": "/w:document/w:body/w:p[142]",
+      "text": "",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "center",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    },
+    {
+      "part": "word/header1.xml",
+      "index": 1,
+      "path": "/w:hdr/w:p[1]",
+      "text": "ESCUELA DE EDUCACIÓN SUPERIOR TECNOLÓGICA PRIVADA LA PONTIFICIA",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "right",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "240",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": null,
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "ESCUELA DE EDUCACIÓN SUPERIOR TECNOLÓGICA PRIVADA LA PONTIFICIA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/header1.xml",
+      "index": 2,
+      "path": "/w:hdr/w:p[2]",
+      "text": "DIRECCIÓN ACADÉMICA ",
+      "deleted_text": "",
+      "style": null,
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": "right",
+      "spacing": {
+        "before": null,
+        "after": "0",
+        "line": "240",
+        "line_rule": "auto"
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": true,
+      "runs": [
+        {
+          "index": 1,
+          "text": "DIRECCIÓN ACADÉMICA",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": null,
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": " ",
+          "bold": true,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/footer1.xml",
+      "index": 1,
+      "path": "/w:ftr/w:p[1]",
+      "text": "Informe Ejecutivo de Experiencias Formativas en Situaciones Reales de Trabajo 2",
+      "deleted_text": "",
+      "style": "Piedepgina",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": null,
+        "line": null,
+        "line_rule": null
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": [
+        {
+          "index": 1,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        },
+        {
+          "index": 2,
+          "text": "Informe Ejecutivo de Experiencias Formativas en Situaciones Reales de Trabajo",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        },
+        {
+          "index": 3,
+          "text": "",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        },
+        {
+          "index": 4,
+          "text": " ",
+          "bold": false,
+          "italic": false,
+          "font": null,
+          "size_half_points": "18",
+          "color": null
+        }
+      ]
+    },
+    {
+      "part": "word/footer1.xml",
+      "index": 2,
+      "path": "/w:ftr/w:p[2]",
+      "text": "",
+      "deleted_text": "",
+      "style": "Piedepgina",
+      "numbering": {
+        "level": null,
+        "num_id": null
+      },
+      "alignment": null,
+      "spacing": {
+        "before": null,
+        "after": null,
+        "line": null,
+        "line_rule": null
+      },
+      "indent": {
+        "left": null,
+        "right": null,
+        "first_line": null,
+        "hanging": null
+      },
+      "page_break_before": false,
+      "keep_next": false,
+      "runs": []
+    }
+  ],
+  "tables": []
+}

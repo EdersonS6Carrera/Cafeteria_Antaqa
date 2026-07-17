@@ -1,0 +1,147 @@
+<main class="app-shell" [class.menu-open]="menuOpen">
+  <button
+    class="mobile-menu-btn"
+    type="button"
+    (click)="toggleMenu()"
+    aria-label="Abrir o cerrar menu"
+  >
+    <span></span><span></span><span></span>
+  </button>
+  <div class="mobile-scrim" (click)="closeMenu()"></div>
+
+  <aside class="side">
+    <div class="brand-mark">
+      <span class="brand-logo">AC</span>
+      <div>
+        <strong>Antaqa Cafe</strong>
+        <small>{{ user()?.rol }}</small>
+      </div>
+    </div>
+    <nav>
+      @if (user()?.rol === "ADMINISTRADOR") {
+        <a
+          routerLink="/admin/resumen"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="layout-dashboard"></i> Dashboard</a
+        >
+        <a
+          routerLink="/admin/personal"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="users"></i> Personal/Staff</a
+        >
+        <a
+          routerLink="/admin/mesas"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="grid-3x3"></i> Plano de Mesas</a
+        >
+        <a
+          routerLink="/admin/productos"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="coffee"></i> Gestionar Productos</a
+        >
+        <a
+          routerLink="/admin/reportes"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="chart-line"></i> Reportes de Ventas</a
+        >
+        <a routerLink="/perfil" routerLinkActive="active" (click)="closeMenu()"
+          ><i data-lucide="user-round"></i> Perfil General</a
+        >
+      }
+      @if (user()?.rol === "MESERO") {
+        <a
+          routerLink="/mesero/atenciones"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="clipboard-list"></i> Atenciones</a
+        >
+        <a
+          routerLink="/mesero/entregas"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="bell-ring"></i> Pedidos por Entregar</a
+        >
+        <a
+          routerLink="/mesero/historial"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="history"></i> Mi historial</a
+        >
+        <a routerLink="/perfil" routerLinkActive="active" (click)="closeMenu()"
+          ><i data-lucide="user-round"></i>Mi Perfil</a
+        >
+      }
+      @if (user()?.rol === "COCINA") {
+        <a
+          routerLink="/cocina/comandas"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="chef-hat"></i>Comandas Recibidas</a
+        >
+        <a
+          routerLink="/cocina/completadas"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="list-checks"></i>Comandas Completadas</a
+        >
+        <a routerLink="/perfil" routerLinkActive="active" (click)="closeMenu()"
+          ><i data-lucide="user-round"></i>Mi Perfil</a
+        >
+      }
+      @if (user()?.rol === "CAJERO") {
+        <a
+          routerLink="/cajero/cobros"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="credit-card"></i> Cobros</a
+        >
+        <a
+          routerLink="/cajero/historial"
+          routerLinkActive="active"
+          (click)="closeMenu()"
+          ><i data-lucide="receipt-text"></i> Mis cobros</a
+        >
+        <a routerLink="/perfil" routerLinkActive="active" (click)="closeMenu()"
+          ><i data-lucide="user-round"></i>Mi Perfil</a
+        >
+      }
+    </nav>
+    <button
+      class="ghost-btn btn-close-system"
+      type="button"
+      (click)="auth.logout()"
+    >
+      <i data-lucide="log-out"></i> Cerrar Sesión
+    </button>
+  </aside>
+
+  <section class="workspace">
+    <header class="topbar">
+      <div class="content-sesion-activa">
+        <div>
+          <small>Sesion activa</small>
+          <h1>{{ user()?.nombres }} {{ user()?.apellidos }}</h1>
+        </div>
+        <div class="topbar-status">
+          <span class="status-dot"></span>
+          <strong>Tiempo real activo</strong>
+        </div>
+      </div>
+      <article class="clay guide-card">
+        <h3><i data-lucide="circle-alert"></i> Instrucciones de uso</h3>
+        <ol class="instruction-list">
+          <li>Selecciona una mesa y confirma el inicio de atencion.</li>
+          <li>Si la atencion ya existe, revisa sus pedidos.</li>
+          <li>Presiona realizar otro pedido para agregar productos.</li>
+          <li>Agrega notas por plato y presiona Enviar a Cocina.</li>
+        </ol>
+      </article>
+    </header>
+    <router-outlet />
+  </section>
+</main>

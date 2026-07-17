@@ -1,0 +1,23 @@
+.table-icon{
+  color: white;
+  background-color: var(--verde);
+}
+
+.modal-mesas{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 100%;
+}
+
+.modal-mesas input{
+  border: 1px solid var(--border-inputs);
+}
+.modal-mesas input:focus{
+  border: 1px solid var(--active-inputs);
+  
+}
+
+.modal-card-mesas{
+  max-width: 438px;
+}

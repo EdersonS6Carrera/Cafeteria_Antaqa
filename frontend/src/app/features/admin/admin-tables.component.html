@@ -1,0 +1,83 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div>
+      <h2>Distribución de Mesas</h2>
+      <p>Supervisa y administra el estado de las mesas del local.</p>
+    </div>
+    <button class="primary-btn" (click)="open()"><i data-lucide="plus"></i> Agregar Mesa</button>
+  </div>
+  <article class="clay data-card">
+    <div class="card-grid">
+      @for (mesa of mesas; track mesa.idMesa) {
+        <button class="table-card table-icon-card" (click)="open(mesa)">
+          <span class="table-icon"><i data-lucide="coffee"></i> </span
+          ><strong>Mesa {{ mesa.numero }}</strong
+          ><span>{{ mesa.codigo }} - {{ mesa.capacidad }} personas</span
+          ><small
+            >{{ mesa.ubicacion || "Sin ubicacion" }} ·
+            {{ mesa.activo ? "Activa" : "Inactiva" }}</small
+          >
+        </button>
+      }
+    </div>
+  </article>
+  @if (modalOpen) {
+    <div class="modal-backdrop" (click)="close()">
+      <form
+        class="modal-card clay modal-card-mesas"
+        (click)="$event.stopPropagation()"
+        (ngSubmit)="save()"
+      >
+        <div class="section-head compact">
+          <h3>{{ form.idMesa ? "Editar Mesa" : "Agregar Nueva Mesa" }}</h3>
+          <button type="button" class="close-modal" (click)="close()">
+            x
+          </button>
+        </div>
+        <div class="form-grid modal-form modal-mesas">
+          <input
+            placeholder="Codigo de Mesa"
+            name="codigo"
+            [(ngModel)]="form.codigo"
+            required
+          />
+          <input
+            type="number"
+            placeholder="Numero"
+            name="numero"
+            [(ngModel)]="form.numero"
+            required
+          />
+          <input
+            type="number"
+            placeholder="Capacidad"
+            name="capacidad"
+            [(ngModel)]="form.capacidad"
+            required
+          />
+          <input
+            placeholder="Ubicacion"
+            name="ubicacion"
+            [(ngModel)]="form.ubicacion"
+          />
+          <label class="check"
+            ><input
+              type="checkbox"
+              name="activo"
+              [(ngModel)]="form.activo"
+            />
+            Activa</label
+          >
+        </div>
+        <div class="modal-actions">
+          <button class="primary-btn" type="submit">Guardar Mesa</button>
+          @if (form.idMesa) {
+            <button type="button" class="ghost-btn" (click)="delete()">
+              Eliminar Mesa
+            </button>
+          }
+        </div>
+      </form>
+    </div>
+  }
+</section>

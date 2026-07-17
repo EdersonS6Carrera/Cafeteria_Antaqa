@@ -1,0 +1,136 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div>
+      <h2>Mi informacion</h2>
+      <p>Verifica y actualiza tus datos</p>
+    </div>
+    <button class="primary-btn btn-sm" (click)="openEdit()">
+      <i data-lucide="refresh-cw"></i>Actualizar datos
+    </button>
+  </div>
+
+  @if (profile) {
+    <article class="visual-profile">
+      <aside class="profile-identity-card">
+        <div class="profile-cover"></div>
+        <div class="profile-avatar-xl">
+          @if (profile.fotoUrl) {
+            <img [src]="profile.fotoUrl" alt="Foto de perfil" />
+          } @else {
+            <span>{{ initials }}</span>
+          }
+        </div>
+        <div class="profile-name-block">
+          <h3>{{ profile.nombres }} {{ profile.apellidos }}</h3>
+          <strong>USUARIO: {{ profile.username }}</strong>
+        </div>
+      </aside>
+
+      <section class="profile-detail-board">
+        <div class="profile-summary-strip">
+          <div class="summary-pill">
+            <span>Estado</span>
+            <b>{{ profile.activo === false ? "Inactivo" : "Activo" }}</b>
+          </div>
+          <div class="summary-pill">
+            <span>Rol Actual</span>
+            <b>{{ profile.rolNombre }}</b>
+          </div>
+          
+        </div>
+
+        <div class="profile-info-grid">
+          <div class="info-tile">
+            <span class="info-icon"><i data-lucide="file-text"></i> </span>
+            <div>
+              <small>Documento</small
+              ><strong>{{ profile.dni || "No registrado" }}</strong>
+            </div>
+          </div>
+          <div class="info-tile">
+            <span class="info-icon"><i data-lucide="tablet-smartphone"></i>  </span>
+            <div>
+              <small>Telefono</small
+              ><strong>{{ profile.telefono || "No registrado" }}</strong>
+            </div>
+          </div>
+          <div class="info-tile wide">
+            <span class="info-icon"><i data-lucide="mail"></i>  </span>
+            <div>
+              <small>Correo</small
+              ><strong>{{ profile.correo || "No registrado" }}</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  }
+
+  @if (editOpen && draft) {
+    <div class="modal-backdrop" (click)="closeEdit()">
+      <form
+        class="modal-card clay pro-modal compact-modal"
+        (click)="$event.stopPropagation()"
+        (ngSubmit)="save()"
+      >
+        <div class="section-head modal-hero">
+          <div class="staff-modal-head">
+            @if (draft.fotoUrl) {
+              <img
+                class="avatar large"
+                [src]="draft.fotoUrl"
+                [alt]="draft.nombres || 'Perfil'"
+              />
+            } @else {
+              <span class="avatar large placeholder">{{
+                draftInitials
+              }}</span>
+            }
+            <div class="modal-title-block">
+              <h3>Actualizar datos</h3>
+              <p>El usuario, rol y contrasena se mantienen protegidos.</p>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="close-modal"
+            (click)="closeEdit()"
+          >
+            x
+          </button>
+        </div>
+        <div class="modal-body compact-form">
+          <label class="field"
+            ><span>Nombres</span
+            ><input name="nombres" [(ngModel)]="draft.nombres" required
+          /></label>
+          <label class="field"
+            ><span>Apellidos</span
+            ><input name="apellidos" [(ngModel)]="draft.apellidos" required
+          /></label>
+          <label class="field"
+            ><span>DNI</span
+            ><input name="dni" [(ngModel)]="draft.dni" required
+          /></label>
+          <label class="field"
+            ><span>Telefono</span
+            ><input name="telefono" [(ngModel)]="draft.telefono"
+          /></label>
+          <label class="field span-2"
+            ><span>Correo</span
+            ><input name="correo" [(ngModel)]="draft.correo" required
+          /></label>
+          <label class="field span-2"
+            ><span>URL de foto</span
+            ><input name="fotoUrl" [(ngModel)]="draft.fotoUrl"
+          /></label>
+        </div>
+        <div class="modal-actions">
+          <button class="primary-btn btn-sm" type="submit">
+            Guardar cambios
+          </button>
+        </div>
+      </form>
+    </div>
+  }
+</section>

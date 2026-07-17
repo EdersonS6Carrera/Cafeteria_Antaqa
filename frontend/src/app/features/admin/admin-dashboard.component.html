@@ -1,0 +1,146 @@
+<section class="panel-stack">
+  <div class="section-head">
+    <div>
+      <small>Administrador</small>
+      <h2>Dashboard operativo</h2>
+    </div>
+    <div class="segmented">
+      @for (tab of tabs; track tab.key) {
+        <button [class.active]="activeTab === tab.key" (click)="activeTab = tab.key">{{ tab.label }}</button>
+      }
+    </div>
+  </div>
+
+  @if (activeTab === 'resumen' && dashboard) {
+    <div class="metric-grid">
+      <article class="metric clay"><small>Ventas historicas</small><strong>{{ dashboard.totalVentas | currency:'PEN':'S/ ' }}</strong></article>
+      <article class="metric clay"><small>Ventas de hoy</small><strong>{{ dashboard.ventasHoy | currency:'PEN':'S/ ' }}</strong></article>
+      <article class="metric clay"><small>Mesas activas</small><strong>{{ dashboard.mesasActivas }}</strong></article>
+      <article class="metric clay"><small>Comandas pendientes</small><strong>{{ dashboard.comandasPendientes }}</strong></article>
+    </div>
+    <div class="two-col">
+      <article class="clay data-card">
+        <h3>Productos mas vendidos</h3>
+        @for (item of dashboard.productosMasVendidos; track item.nombre) {
+          <div class="row-line"><span>{{ item.nombre }}</span><strong>{{ item.cantidad }}</strong></div>
+        }
+      </article>
+      <article class="clay data-card">
+        <h3>Ventas por metodo</h3>
+        @for (item of dashboard.ventasPorMetodoPago; track item.metodo) {
+          <div class="row-line"><span>{{ item.metodo }}</span><strong>{{ item.total | currency:'PEN':'S/ ' }}</strong></div>
+        }
+      </article>
+    </div>
+  }
+
+  @if (activeTab === 'ventas') {
+    <article class="clay data-card">
+      <h3>Reporte detallado de ventas</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Fecha</th><th>Tipo</th><th>Numero</th><th>Cliente</th><th>Cajero</th><th>Total</th></tr></thead>
+          <tbody>
+            @for (sale of sales; track sale['id_comprobante']) {
+              <tr>
+                <td>{{ sale['fecha_emision'] | date:'short' }}</td>
+                <td>{{ sale['tipo_comprobante'] }}</td>
+                <td>{{ sale['serie'] }}-{{ sale['numero'] }}</td>
+                <td>{{ sale['nombre_razon_social'] || sale['numero_documento_cliente'] || 'Consumidor final' }}</td>
+                <td>{{ sale['cajero_nombre'] }}</td>
+                <td>{{ sale['total'] | currency:'PEN':'S/ ' }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </article>
+  }
+
+  @if (activeTab === 'usuarios') {
+    <article class="clay data-card">
+      <h3>Personal</h3>
+      <form class="form-grid" (ngSubmit)="saveUsuario()">
+        <input placeholder="Nombres" name="unombres" [(ngModel)]="usuarioForm.nombres" required>
+        <input placeholder="Apellidos" name="uapellidos" [(ngModel)]="usuarioForm.apellidos" required>
+        <input placeholder="DNI" name="udni" [(ngModel)]="usuarioForm.dni" required>
+        <input placeholder="Telefono" name="utelefono" [(ngModel)]="usuarioForm.telefono">
+        <input placeholder="Correo" name="ucorreo" [(ngModel)]="usuarioForm.correo" required>
+        <input placeholder="Usuario" name="uusername" [(ngModel)]="usuarioForm.username" required>
+        <input placeholder="Contrasena" name="upassword" [(ngModel)]="usuarioForm.password" [required]="!usuarioForm.idUsuario">
+        <select name="urol" [(ngModel)]="usuarioForm.idRol" required>
+          @for (rol of roles; track rol.idRol) { <option [ngValue]="rol.idRol">{{ rol.nombre }}</option> }
+        </select>
+        <label class="check"><input type="checkbox" name="uactivo" [(ngModel)]="usuarioForm.activo"> Activo</label>
+        <button class="primary-btn" type="submit">{{ usuarioForm.idUsuario ? 'Actualizar' : 'Crear' }}</button>
+      </form>
+      <div class="list-grid">
+        @for (item of usuarios; track item.idUsuario) {
+          <div class="mini-card">
+            <strong>{{ item.nombres }} {{ item.apellidos }}</strong><small>{{ item.rolNombre }} · {{ item.username }}</small>
+            <div><button (click)="editUsuario(item)">Editar</button><button (click)="deleteUsuario(item)">Eliminar</button></div>
+          </div>
+        }
+      </div>
+    </article>
+  }
+
+  @if (activeTab === 'mesas') {
+    <article class="clay data-card">
+      <h3>Mesas</h3>
+      <form class="form-grid" (ngSubmit)="saveMesa()">
+        <input placeholder="Codigo" name="mcodigo" [(ngModel)]="mesaForm.codigo" required>
+        <input type="number" placeholder="Numero" name="mnumero" [(ngModel)]="mesaForm.numero" required>
+        <input type="number" placeholder="Capacidad" name="mcapacidad" [(ngModel)]="mesaForm.capacidad" required>
+        <input placeholder="Ubicacion" name="mubicacion" [(ngModel)]="mesaForm.ubicacion">
+        <label class="check"><input type="checkbox" name="mactivo" [(ngModel)]="mesaForm.activo"> Activa</label>
+        <button class="primary-btn" type="submit">{{ mesaForm.idMesa ? 'Actualizar' : 'Crear' }}</button>
+      </form>
+      <div class="list-grid">
+        @for (item of mesas; track item.idMesa) {
+          <div class="mini-card"><strong>Mesa {{ item.numero }}</strong><small>{{ item.codigo }} · {{ item.capacidad }} personas</small><div><button (click)="editMesa(item)">Editar</button><button (click)="deleteMesa(item)">Eliminar</button></div></div>
+        }
+      </div>
+    </article>
+  }
+
+  @if (activeTab === 'categorias') {
+    <article class="clay data-card">
+      <h3>Categorias</h3>
+      <form class="form-grid" (ngSubmit)="saveCategoria()">
+        <input placeholder="Nombre" name="cnombre" [(ngModel)]="categoriaForm.nombre" required>
+        <input placeholder="Descripcion" name="cdescripcion" [(ngModel)]="categoriaForm.descripcion">
+        <label class="check"><input type="checkbox" name="cactivo" [(ngModel)]="categoriaForm.activo"> Activa</label>
+        <button class="primary-btn" type="submit">{{ categoriaForm.idCategoria ? 'Actualizar' : 'Crear' }}</button>
+      </form>
+      <div class="list-grid">
+        @for (item of categorias; track item.idCategoria) {
+          <div class="mini-card"><strong>{{ item.nombre }}</strong><small>{{ item.descripcion || 'Sin descripcion' }}</small><div><button (click)="editCategoria(item)">Editar</button><button (click)="deleteCategoria(item)">Eliminar</button></div></div>
+        }
+      </div>
+    </article>
+  }
+
+  @if (activeTab === 'productos') {
+    <article class="clay data-card">
+      <h3>Productos</h3>
+      <form class="form-grid" (ngSubmit)="saveProducto()">
+        <select name="pcategoria" [(ngModel)]="productoForm.idCategoria" required>
+          @for (cat of categorias; track cat.idCategoria) { <option [ngValue]="cat.idCategoria">{{ cat.nombre }}</option> }
+        </select>
+        <input placeholder="Nombre" name="pnombre" [(ngModel)]="productoForm.nombre" required>
+        <input type="number" step="0.10" placeholder="Precio con IGV" name="pprecio" [(ngModel)]="productoForm.precio" required>
+        <input placeholder="Imagen URL" name="pimagen" [(ngModel)]="productoForm.imagenUrl">
+        <input placeholder="Descripcion" name="pdescripcion" [(ngModel)]="productoForm.descripcion">
+        <label class="check"><input type="checkbox" name="pdisponible" [(ngModel)]="productoForm.disponible"> Disponible</label>
+        <label class="check"><input type="checkbox" name="pactivo" [(ngModel)]="productoForm.activo"> Activo</label>
+        <button class="primary-btn" type="submit">{{ productoForm.idProducto ? 'Actualizar' : 'Crear' }}</button>
+      </form>
+      <div class="list-grid">
+        @for (item of productos; track item.idProducto) {
+          <div class="mini-card"><strong>{{ item.nombre }}</strong><small>{{ item.categoriaNombre }} · {{ item.precio | currency:'PEN':'S/ ' }}</small><div><button (click)="editProducto(item)">Editar</button><button (click)="deleteProducto(item)">Eliminar</button></div></div>
+        }
+      </div>
+    </article>
+  }
+</section>

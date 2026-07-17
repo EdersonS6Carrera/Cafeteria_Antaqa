@@ -1,0 +1,27 @@
+<section class="panel-stack">
+  <div class="section-head hero-head">
+    <div>
+      <h2>Comandas listas</h2>
+      <p>Pedidos que cocina ya dejo listos para entregar al cliente.</p>
+    </div>
+    <button class="primary-btn" (click)="load()"><i data-lucide="refresh-cw"></i>Actualizar Comandas</button>
+  </div>
+  <article class="clay data-card">
+    <div class="list-grid">
+      @for (cmd of readyComandas; track cmd.idComanda) {
+        <div class="mini-card">
+          <strong
+            >#{{ cmd.idComanda }} ·
+            {{
+              cmd.mesaNumero ? "Mesa " + cmd.mesaNumero : "Para llevar"
+            }}</strong
+          >
+          <small>{{ cmd.fechaGeneracion | date: "short" }}</small>
+          <button class="primary-btn" (click)="deliver(cmd)">
+            Marcar entregada
+          </button>
+        </div>
+      }
+    </div>
+  </article>
+</section>

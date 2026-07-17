@@ -1,0 +1,63 @@
+<section class="login-page">
+  <form class="login-card clay" (ngSubmit)="submit()">
+    <div class="logo-cup">
+      <span><i data-lucide="coffee"></i> </span>
+    </div>
+    <h1>ANTAQA CAFE</h1>
+    <p>Sistema de Control - Seleccione su Rol</p>
+
+    <div class="role-grid">
+      @for (role of roles; track role.name) {
+        <button
+          type="button"
+          class="role-card"
+          [class.selected]="selectedRole === role.name"
+          (click)="selectRole(role.name)"
+        >
+          <i data-lucide="shield-check"></i>
+          <strong>{{ role.label }}</strong>
+          <small>{{ role.tip }}</small>
+        </button>
+      }
+    </div>
+
+    <label>
+      <span class="datos-login">Usuario</span>
+
+      <input
+        name="username"
+        [(ngModel)]="username"
+        required
+        placeholder="Ingresa tu nombre de usuario"
+      />
+    </label>
+
+    <label>
+      <span class="datos-login">Contrasena</span>
+      <span class="password-row">
+        <input
+          name="password"
+          [type]="showPassword ? 'text' : 'password'"
+          [(ngModel)]="password"
+          required
+          placeholder="Ingresar tu contrasena"
+          autocomplete="new-password"
+        />
+        <button
+          type="button"
+          class="icon-btn"
+          (click)="showPassword = !showPassword"
+          [title]="showPassword ? 'Ocultar' : 'Mostrar'">
+                        <i [attr.data-lucide]="showPassword ? 'eye-off' : 'eye'"></i>
+          {{ showPassword ? "Ocultar" : "Ver" }}
+
+        </button>
+      </span>
+    </label>
+
+    <button class="primary-btn" type="submit" [disabled]="loading">
+      {{ loading ? "Ingresando al sistema..." : "Ingresar al sistema"
+      }}<i data-lucide="arrow-right"></i>
+    </button>
+  </form>
+</section>
